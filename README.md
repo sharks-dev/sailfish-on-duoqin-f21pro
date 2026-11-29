@@ -109,6 +109,8 @@ We have [non-updatable apex](https://sailfishos.wiki/link/20#bkmrk---experimenta
 
 Remove line `restorecon --recursive --skip-ce /data` from init.rc
 
+Elros reckons we might need [tls-padding](https://github.com/mer-hybris/tls-padding). See examples [1](https://github.com/mer-hybris/s19mps-droid-configs/blob/master/patterns/patterns-sailfish-device-adaptation-s19mps.inc#L49) and [2](https://github.com/mer-hybris/s19mps-droid-configs/blob/master/sparse/etc/ld.so.preload)
+
 ## Also handy:
 For information on the hardware, how to unlock bootloader, mtkclient, etc.: https://github.com/AlikornSause/Notes-on-QIN-F21-PRO
 
